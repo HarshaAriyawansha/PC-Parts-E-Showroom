@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html> 
+    <head> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> HELLO Technology Company </title>
+        <!--CSS File-->
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <!--Icon File-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <!--Top Line-->
+    <div class="topline">
+        <!--Company Logo-->
+        <img src="Images\logo.png" alt="" name="logo" class="Clogo">
+        <div class="toplinebutton">
+             <!--Search Bar-->
+             <div class="asearchbar" >
+                <form >
+                  <i class="fas fa-search"></i><input type="text" placeholder="                     --  Search here  --">
+                    <button type="submit" class="sbtn">Search</button>
+                </form>
+             </div>
+             <div class="topbutton">
+                <!--Signup Button-->
+                <button type="button" name="Signin" id="Csignin"> Sign up </button>
+                <!--Login Button-->
+                <button type="submit" name="Login" id="Clogin"> Sign in </button>
+                <!--Darkmode Button-->
+                <label class="switch">
+                  <input type="checkbox">
+                  <span class="slider round"></span>
+                </label>
+                <!--Cart Button-->
+                <button type="submit" class="btncart"><i class="fa-solid fa-cart-shopping"></i></button>
+             </div>
+    </div>
+    <!--Category Button-->
+    <div class="navibar">
+      <ul>
+        <li class="dropdown">
+          <a href="javascript:void(0)" class="dropbtn"><i class="fa-solid fa-list fa-2xl"></i></a>
+          <div class="dropdown-content">
+            <a href="processors.html">Processors</a>
+            <a href="motherboards.html">Mother Boards</a>
+            <a href="graphicscards.html">Graphics Cards</a>
+            <a href="memory.html">Memory</a>
+            <a href="storage.html">Storage</a>
+            <a href="powersupply.html">Power Supply</a>
+            <a href="cooler.html">Coolers</a>
+            <a href="casing.html">Casing</a>
+          </div>
+        </li>
+        <!--Menu Bar-->
+        <div class="menu">
+          <li> <a href="index.html"> Home </a></li>
+          <li> <a href="news.html"> News </a></li>
+          <li> <a href="aboutus.html"> About Us </a></li>
+          <li> <a href="contactus.html"> Contact Us</a></li>
+        </div>
+      </ul>
+    </div>
+    <!--Images-->
+    <div class="img" style="max-width:500px">  
+        <img class="mySlides" src="Images\Img2.jpg">
+        <img class="mySlides" src="Images\Img3.jpg">
+        <img class="mySlides" src="Images\Img4.jpg">
+        <img class="mySlides" src="Images\Img5.jpg">
+        <img class="mySlides" src="Images\Img6.jpg">
+    </div><br>
+    <!--Catagore Picture Button-->
+    <div class="grid-container">
+        <div class="menuu"><a href="processors.html"><button class="processorspb"><img src="Images/Button/cpu.png" alt="">Processors</button></a></div>
+        <a href="motherboards.html"><button class="motherboardspb"><img src="Images/Button/motherboard.png" alt="">Mother Boards</button></a>
+        <a href="graphicscards.html"><button class="graphicscardspb"><img src="Images/Button/graphicscards.png" alt="">Graphics Cards</button></a>
+        <a href="memory.html"><button class="memorypb"><img src="Images/Button/ram.png" alt="">Memory</button></a>
+        <a href="storage.html"><button class="storagepb"><img src="Images/Button/ssd.png" alt="">Storage</button></a>
+        <a href="powersupply.html"><button class="powersupplypb"><img src="Images/Button/powersupply.png" alt="">Power Supply</button></a>
+        <a href="cooler.html"><button class="coolerpb"><img src="Images/Button/cooler.png" alt="">Coolers</button></a>
+        <a href="casing.html"><button class="casingpb"><img src="Images/Button/computercase.png" alt="">Case</button></a>
+    </div>
+    <!--Last Line-->
+    <footer>
+      <div class="info">
+          <ul class="info-list">
+              <p class="fheading">BRANCHES</p>
+              <P class="fsubheading">DEHIWALA</P>
+              <li><a href="https://maps.app.goo.gl/8r4ifrrdf974bZxN7">NO 195/4, Bandaranayaka Road, Dehiwala. </a></li><br>
+              <p class="fsubheading">POLONNARUWA</p>
+              <li><a href="https://maps.app.goo.gl/RZTzN9uLdE5GoHoz6">NO 309, Nuwaragala, Polonnaruwa. </a></li>
+          </ul>
+      </div>
+      <div class="socialmedia">
+          <ul>
+              <p class="fheading">FOLLOW US</p>
+              <li><a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a></li>
+              <li><a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a></li>
+              <li><a href="https://www.tiktok.com/"><i class="fa-brands fa-tiktok"></i></a></li>
+              <li><a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a></li>
+              <li><a href="https://discord.com/"><i class="fa-brands fa-discord"></i></a></li>
+              <li><a href="https://twitter.com/"><i class="fa-brands fa-square-twitter"></i></a></li>
+          </ul>
+      </div>
+      <div class="last-line">
+        <p>Copyright © 2023 HELLO Technology Company (PVT) Ltd. All Rights Reserved</p>
+      </div>
+  </footer>
+    
+    <script>
+        var myIndex = 0;
+        carousel();
+        
+        function carousel() {
+          var i;
+          var x = document.getElementsByClassName("mySlides");
+          for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";  
+          }
+          myIndex++;
+          if (myIndex > x.length) {myIndex = 1}    
+          x[myIndex-1].style.display = "block";  
+          setTimeout(carousel, 3000); 
+        }
+        </script>
+    
+    </body>
+</html>

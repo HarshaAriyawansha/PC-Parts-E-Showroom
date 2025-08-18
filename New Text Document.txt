@@ -1,0 +1,362 @@
+.menubar{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #554c3d;
+    text-align: center;
+}
+li{
+    align-items: center;
+    float: left;
+    list-style-type: none;
+}
+li a{
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    margin-right: 30px;
+
+}
+li a :hover{
+    background-color: #111;
+}
+<button type="submit"><i class="fa-solid fa-list fa-2xl"></i></button>
+.menu{
+    
+    position: absolute;
+    left: 400px;
+    top: 118px;
+    letter-spacing: 3px;
+    word-spacing: 10px;
+}
+<li> <a href="store.html"> Store </a></li>
+
+            <div class="field_label">  : </div>
+            <div class="field_item">  </div>
+
+            <div class="field_label">  : </div>
+            <div class="field_item">  </div>
+
+            <div class="field_label">  : </div>
+            <div class="field_item">  </div>
+
+            <div class="field_label">  : </div>
+            <div class="field_item">  </div>
+
+            <div class="field_label">  : </div>
+            <div class="field_item">  </div>
+
+            <div class="field_label">  : </div>
+            <div class="field_item">  </div>
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MSI B550M PRO-VDH WIFI Motherboard</title>
+
+  <link rel="stylesheet" href="D:\Education\HND IT\HNDIT1052 - ICT Project (Individual)\Project\1\style.css">
+
+</head>
+
+<body>
+
+
+
+  <div class="Heading">
+
+    <h1>MSI B550M PRO-VDH WIFI Motherboard</h1>
+
+    <img src="https://www.msi.com/global/products/motherboard/b550m-pro-vdh-wifi.jpg" alt="MSI B550M PRO-VDH WIFI Motherboard">
+
+  </div>
+
+
+
+  <button class="Add_Cart">Add to Cart</button><br><br>
+
+  <button class="Buy">Buy Now</button>
+
+
+
+  <div class="Details_List">
+
+    <p>3 YEARS WARRANTY</p>
+
+
+
+    <ul>
+
+      <li class="Sub_Heading">Essentials</li><br>
+
+      <ul class="pList">
+
+        <li>Chipset: AMD AM4 B550</li>
+
+        <li>Socket: AM4</li>
+
+        <li>Supported CPUs: AMD Ryzen 5000 Series, AMD Ryzen 4000 Series</li>
+
+        <li>Form Factor: Micro ATX</li>
+
+        <li>Dimensions: 244 x 208 mm</li>
+
+      </ul><br><hr>
+
+
+
+      <li class="Sub_Heading">Memory Features</li><br>
+
+      <ul class="pList">
+
+        <li>Memory Slots: 4x DDR4 DIMM slots</li>
+
+        <li>Max Memory Size: 128 GB</li>
+
+        <li>Supported Memory Types: DDR4-3200, DDR4-2933, DDR4-2666</li>
+
+        <li>Memory Channels: Dual Channel</li>
+
+      </ul><br><hr>
+
+
+
+      <li class="Sub_Heading">Storage Options</li><br>
+
+      <ul class="pList">
+
+        <li>PCI Express Slots: 1x PCIe 4.0 x16, 1x PCIe 3.0 x16</li>
+
+        <li>M.2 Slots: 2x M.2 slots (PCIe 4.0 x4)</li>
+
+        <li>SATA Ports: 6x SATA III ports</li>
+
+        <li>Supports RAID 0, 1, 5, 10</li>
+
+      </ul><br><hr>
+
+
+
+      <li class="Sub_Heading">Expansion Slots</li><br>
+
+      <ul class="pList">
+
+        <li>PCIe Slots: 1x PCIe 4.0 x16, 1x PCIe 3.0 x16</li>
+
+        <li>PCI Slots: 3x PCI slots</li>
+
+        <li>M.2 Slots: 2x M.2 slots (PCIe 4.0 x4)</li>
+
+      </ul><br><hr>
+
+
+
+      <li class="Sub_Heading">Networking</li><br>
+
+      <ul class="pList">
+
+        <li>LAN: 2.5 Gigabit LAN</li>
+
+        <li>Wi-Fi: Wi-Fi 6 AX200</li>
+
+        <li>Bluetooth: Bluetooth 5.2</li>
+
+      </ul><br><hr>
+
+
+
+      <li class="Sub_Heading">Audio</li><br>
+
+      <ul class="pList">
+
+        <li>Realtek® ALC892 codec</li>
+
+        <li>Supports 7.1-channel audio</li>
+
+      </ul><br><hr>
+
+
+
+      <li class="Sub_Heading">USB Ports</li><br>
+
+      <ul class="pList">
+
+        <li>USB 3.2 Gen 2 Type-A: 1x (front panel)</li>
+
+        <li>USB 3.2 Gen 1 Type-A: 4x (rear panel)</li>
+
+        <li>USB 2.0 Type-A: 4x (front panel)</li>
+
+        <li>USB 2.0 Type-A: 2x (rear panel)</li>
+
+     </ul>
+
+    </ul>
+
+</div>
+
+</body>
+
+</html>
+
+this tamplte using i want ASUS CERBERUS GTX 1050TI 4GB OC graphic card details
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////
+/**/
+@media screen and (max-width:800px) {
+    .Clogo{
+        width: 10%;
+        height: 10%;
+        float: left;
+        margin-top: 14px;
+        margin-left: 20px;
+    }
+    .searchbar{
+        width: 300px;
+        height: 20px;
+        position: absolute;
+        margin-left: 150px;
+        margin-top: 20px;
+    }
+    form button{
+        width: 60px;
+        height: 20px;
+    }
+    .sbtn{
+        font-size: 9px;
+        }
+
+    .topbutton{
+        width: 100px;
+        position: absolute;
+        margin-left: 85%;
+        margin-top: 90px;
+        
+    }
+    .darkmode{
+        width: 38px;
+        height: 30px;
+        margin-left: 85%;
+        margin-top: 5px;
+    }
+    .btncart{
+        width: 40px;
+        height: 40px;
+        margin-left: 80%;
+        margin-top: 8px;
+        
+    }
+    .navibar{
+        width: 17%;
+    }
+    .coverpicture{
+        width: 6%;
+    }
+    .lastline{
+        width: 100%;
+    }
+
+}
+@media screen and (max-width:587px) {
+    .Clogo{
+        width: 4%;
+        height: 3%;
+        float: left;
+        margin-top: 14px;
+        margin-left: 20px;
+    }
+    .searchbar{
+        width: 300px;
+        height: 20px;
+        position: absolute;
+        margin-left: 60px;
+        margin-top: 20px;
+    }
+    form button{
+        width: 40px;
+        height: 20px;
+    }
+    .sbtn{
+        font-size: 9px;
+        }
+
+    .topbutton{
+        width: 100px;
+        margin-left: 85%;
+        margin-top: 90px;
+        
+    }
+    .darkmode{
+        width: 38px;
+        height: 30px;
+        margin-left: 85%;
+        margin-top: 5px;
+    }
+    .btncart{
+        width: 40px;
+        height: 40px;
+        margin-left: 80%;
+        margin-top: 8px;
+        
+    }
+    .navibar{
+        width: 17%;
+    }
+    .coverpicture{
+        width: 6%;
+    }
+    .lastline{
+        width: 100%;
+        text-align: center;
+        font-size: small;
+    }
+    .info{
+        font-size: small;
+    }
+    .fsubheading{
+        font-size: small;
+    }
+    .fheading{
+        font-size: small;
+    }
+    .info-list{
+        font-size: 4px;
+    }
+}
+
+
+////////////////////
+<p>We are a team of passionate PC enthusiasts who are dedicated to providing our customers with the best possible experience.</p>
+    <p>We offer a wide selection of PC parts from all the top brands, as well as expert advice and support to help you build the perfect PC for your needs.</p>
+    <p>We are committed to providing our customers with the best possible prices and service, and we are always here to help you find the right parts for your budget.</p>
